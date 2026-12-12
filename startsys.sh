@@ -226,31 +226,31 @@ warn_eol_versions() {
     local warning_message=""
     case "${release}:${os_version}" in
         debian:9)
-            warning_title="当前系统为 Debian 9"
-            warning_message="Debian 9 已停止维护，当前系统仅建议作为临时过渡环境使用。"
+            warning_title="当前系统 Debian 9 已停止维护"
+            warning_message="官方已停止提供安全更新，继续使用存在安全风险，请尽快升级到较新的 Debian 版本。"
             ;;
         debian:10)
-            warning_title="当前系统为 Debian 10"
-            warning_message="Debian 10 已停止维护，当前系统仅建议作为临时过渡环境使用。"
+            warning_title="当前系统 Debian 10 已停止维护"
+            warning_message="官方已停止提供安全更新，继续使用存在安全风险，请尽快升级到较新的 Debian 版本。"
             ;;
         debian:11)
-            warning_title="当前系统为 Debian 11"
-            warning_message="Debian 11 已停止维护，请尽快升级到受支持的系统版本。"
+            warning_title="当前系统 Debian 11 已停止维护"
+            warning_message="官方已停止提供安全更新，继续使用存在安全风险，请尽快升级到较新的 Debian 版本。"
             ;;
         ubuntu:16)
-            warning_title="当前系统为 Ubuntu 16"
-            warning_message="Ubuntu 16 已停止维护，当前系统仅建议作为临时过渡环境使用。"
+            warning_title="当前系统 Ubuntu 16.04 已停止维护"
+            warning_message="官方已停止提供安全更新，继续使用存在安全风险，请尽快升级到较新的 Ubuntu 版本。"
             ;;
         centos:7)
-            warning_title="当前系统为 CentOS 7"
-            warning_message="CentOS 7 已停止维护，请尽快升级到受支持的系统版本。"
+            warning_title="当前系统 CentOS 7 已停止维护"
+            warning_message="官方已停止提供安全更新，继续使用存在安全风险，请尽快迁移到仍在维护的系统。"
             ;;
         *)
             return 0
             ;;
     esac
-    echo -e "\n${YELLOWFLASH}${WARN} 严重提醒：${warning_title}${PLAIN}"
-    echo -e "${YELLOWFLASH}${WARN} ${warning_message}${PLAIN}\n"
+    echo -e "${YELLOW}${WARN} 严重提醒：${warning_title}${PLAIN}"
+    echo -e "${YELLOW}${WARN} ${warning_message}${PLAIN}\n"
 }
 
 # 解析命令行参数
